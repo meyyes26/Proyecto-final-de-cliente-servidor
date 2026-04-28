@@ -1,0 +1,56 @@
+Rutina: rutina.txt
+Correr - Cardio (20 min)
+Bicicleta - Cardio (15 min)
+Flexiones - Fuerza (10 min)
+Sentadillas - Fuerza (12 min)
+Saltar cuerda - Cardio (10 min)
+Caminata rapida - Cardio (25 min)
+Abdominales - Fuerza (15 min)
+Planchas - Fuerza (8 min)
+
+Rutina: Rutinasuave.txt
+Saltar cuerda - Cardio (10 min)
+
+Rutina: RutinaAriel.txt
+Correr - Cardio (20 min)
+Flexiones - Fuerza (10 min)
+Sentadillas - Fuerza (12 min)
+Saltar cuerda - Cardio (10 min)
+Caminata rapida - Cardio (25 min)
+
+Rutina: RutinaAbril.txt
+Correr - Cardio (20 minutos)
+Flexiones - Fuerza (10 minutos)
+Saltar cuerda - Cardio (10 minutos)
+Planchas - Fuerza (8 minutos)
+
+Rutina: Rutinapractca.txt
+Flexiones - Fuerza (10 minutos)
+Sentadillas - Fuerza (12 minutos)
+Saltar cuerda - Cardio (10 minutos)
+
+Rutina: Rutinaprueba.txt
+Bicicleta - Cardio (15 minutos)
+Saltar cuerda - Cardio (10 minutos)
+Caminata rapida - Cardio (25 minutos)
+Abdominales - Fuerza (15 minutos)
+
+Rutina: RUTINA2,txt
+Bicicleta - Cardio (15 minutos)
+Flexiones - Fuerza (10 minutos)
+Sentadillas - Fuerza (12 minutos)
+Saltar cuerda - Cardio (10 minutos)
+Abdominales - Fuerza (15 minutos)
+
+Rutina: RUTINAPRACTICA3
+Bicicleta - Cardio (15 minutos)
+Sentadillas - Fuerza (12 minutos)
+Caminata rapida - Cardio (25 minutos)
+Planchas - Fuerza (8 minutos)
+
+Rutina: RUTINAPRACTICA4
+Correr - Cardio (20 minutos)
+Bicicleta - Cardio (15 minutos)
+Flexiones - Fuerza (10 minutos)
+Sentadillas - Fuerza (12 minutos)
+
